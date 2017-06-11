@@ -1,0 +1,1 @@
+(c) 2017 Marc Gagnon CC-BY-SA
