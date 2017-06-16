@@ -1,1 +1,3 @@
-Bienvenue sur « Découvrir WordPress »
+Bienvenue sur « Découvrir WordPress ».
+
+Mise à jour.
